@@ -1,0 +1,404 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\csn\\QuanLyThiDuaGV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Database\\QLThiDuaGiaoVien.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\QLThiDuaGiaoVien.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Data\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Data\\Session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\Session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.Web\\wwwroot\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.Web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.Web\\wwwroot\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\Models\\Dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.Web\\Models\\Dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormThongKe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormThongKe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLThiDuaGiaoVien.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormDanhHieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormDanhHieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormGiaoVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormGiaoVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormKhenThuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormKhenThuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormToChuyenMon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormToChuyenMon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\obj\\project.assets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\project.assets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormMain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormMain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Forms\\FormLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FormLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\HUONG_DAN_CAI_DAT_VA_CHAY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HUONG_DAN_CAI_DAT_VA_CHAY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_TIEN_DO_TUAN_2.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BAO_CAO_TIEN_DO_TUAN_2.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_DO_AN_CSN.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BAO_CAO_DO_AN_CSN.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\csn\\QuanLyThiDuaGV\\Database\\QLThiDuaGiaoVien.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\QLThiDuaGiaoVien.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\styles.css",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.Web\\wwwroot\\styles.css",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\styles.css",
+              "RelativeToolTip": "QLThiDuaGiaoVien.Web\\wwwroot\\styles.css",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-02T05:20:45.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\Models\\Dtos.cs",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.Web\\Models\\Dtos.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\Models\\Dtos.cs",
+              "RelativeToolTip": "QLThiDuaGiaoVien.Web\\Models\\Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:59:45.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.Web\\appsettings.json",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\appsettings.json",
+              "RelativeToolTip": "QLThiDuaGiaoVien.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T04:25:52.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-29T06:36:04.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QLThiDuaGiaoVien.sql ",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Database\\QLThiDuaGiaoVien.sql",
+              "RelativeDocumentMoniker": "Database\\QLThiDuaGiaoVien.sql",
+              "ToolTip": "QLThiDuaGiaoVien.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-10T12:25:04.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormThongKe.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormThongKe.cs",
+              "RelativeDocumentMoniker": "Forms\\FormThongKe.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormThongKe.cs",
+              "RelativeToolTip": "Forms\\FormThongKe.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAKAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:29.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseHelper.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAEAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:58.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Data\\Session.cs",
+              "RelativeDocumentMoniker": "Data\\Session.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Data\\Session.cs",
+              "RelativeToolTip": "Data\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T13:28:10.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "app.js",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\app.js",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.Web\\wwwroot\\app.js",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\app.js",
+              "RelativeToolTip": "QLThiDuaGiaoVien.Web\\wwwroot\\app.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T05:20:32.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.Web\\wwwroot\\index.html",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.Web\\wwwroot\\index.html",
+              "RelativeToolTip": "QLThiDuaGiaoVien.Web\\wwwroot\\index.html",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-02T05:20:37.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QLThiDuaGiaoVien.csproj.user",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj.user",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.csproj.user",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj.user",
+              "RelativeToolTip": "QLThiDuaGiaoVien.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-11-06T02:43:42.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QLThiDuaGiaoVien.csproj",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj",
+              "RelativeDocumentMoniker": "QLThiDuaGiaoVien.csproj",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\QLThiDuaGiaoVien.csproj",
+              "RelativeToolTip": "QLThiDuaGiaoVien.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-06T02:43:35.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormDanhHieu.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormDanhHieu.cs",
+              "RelativeDocumentMoniker": "Forms\\FormDanhHieu.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormDanhHieu.cs",
+              "RelativeToolTip": "Forms\\FormDanhHieu.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:29:58.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormGiaoVien.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormGiaoVien.cs",
+              "RelativeDocumentMoniker": "Forms\\FormGiaoVien.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormGiaoVien.cs",
+              "RelativeToolTip": "Forms\\FormGiaoVien.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:19.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormKhenThuong.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormKhenThuong.cs",
+              "RelativeDocumentMoniker": "Forms\\FormKhenThuong.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormKhenThuong.cs",
+              "RelativeToolTip": "Forms\\FormKhenThuong.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:36:35.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T02:43:07.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormToChuyenMon.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormToChuyenMon.cs",
+              "RelativeDocumentMoniker": "Forms\\FormToChuyenMon.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormToChuyenMon.cs",
+              "RelativeToolTip": "Forms\\FormToChuyenMon.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:30.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "Forms\\FormMain.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormMain.cs",
+              "RelativeToolTip": "Forms\\FormMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:23.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "project.assets.json",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\obj\\project.assets.json",
+              "RelativeDocumentMoniker": "obj\\project.assets.json",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\obj\\project.assets.json",
+              "RelativeToolTip": "obj\\project.assets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-22T13:04:35.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Forms\\FormLogin.cs",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\Forms\\FormLogin.cs",
+              "RelativeToolTip": "Forms\\FormLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:27:20.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HUONG_DAN_CAI_DAT_VA_CHAY.md",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\HUONG_DAN_CAI_DAT_VA_CHAY.md",
+              "RelativeDocumentMoniker": "HUONG_DAN_CAI_DAT_VA_CHAY.md",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\HUONG_DAN_CAI_DAT_VA_CHAY.md",
+              "RelativeToolTip": "HUONG_DAN_CAI_DAT_VA_CHAY.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-10T12:29:43.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BAO_CAO_TIEN_DO_TUAN_2.md",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_TIEN_DO_TUAN_2.md",
+              "RelativeDocumentMoniker": "BAO_CAO_TIEN_DO_TUAN_2.md",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_TIEN_DO_TUAN_2.md",
+              "RelativeToolTip": "BAO_CAO_TIEN_DO_TUAN_2.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-10T12:29:37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BAO_CAO_DO_AN_CSN.md",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_DO_AN_CSN.md",
+              "RelativeDocumentMoniker": "BAO_CAO_DO_AN_CSN.md",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\BAO_CAO_DO_AN_CSN.md",
+              "RelativeToolTip": "BAO_CAO_DO_AN_CSN.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-10T12:29:08.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "QLThiDuaGiaoVien.dll",
+              "DocumentMoniker": "D:\\csn\\QuanLyThiDuaGV\\obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll",
+              "RelativeDocumentMoniker": "obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll",
+              "ToolTip": "D:\\csn\\QuanLyThiDuaGV\\obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll",
+              "RelativeToolTip": "obj\\Debug\\net10.0-windows\\ref\\QLThiDuaGiaoVien.dll",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
+              "WhenOpened": "2026-11-10T12:27:43.415Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.exe
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.deps.json
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.runtimeconfig.json
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.pdb
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.csproj.AssemblyReference.cache
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.AssemblyInfoInputs.cache
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.AssemblyInfo.cs
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.csproj.CoreCompileInputs.cache
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDua.74F2B951.Up2Date
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.dll
+D:\csn\New folder\obj\Debug\net10.0-windows\refint\QLThiDuaGiaoVien.dll
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.pdb
+D:\csn\New folder\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.genruntimeconfig.cache
+D:\csn\New folder\obj\Debug\net10.0-windows\ref\QLThiDuaGiaoVien.dll
+D:\csn\New folder\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.dll.config
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.exe
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.dll.config
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.deps.json
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.runtimeconfig.json
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\QLThiDuaGiaoVien.pdb
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\QuanLyThiDuaGV\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.csproj.AssemblyReference.cache
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.AssemblyInfoInputs.cache
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.AssemblyInfo.cs
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.csproj.CoreCompileInputs.cache
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDua.74F2B951.Up2Date
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.dll
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\refint\QLThiDuaGiaoVien.dll
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.pdb
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\QLThiDuaGiaoVien.genruntimeconfig.cache
+D:\csn\QuanLyThiDuaGV\obj\Debug\net10.0-windows\ref\QLThiDuaGiaoVien.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.exe
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.dll.config
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.deps.json
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.runtimeconfig.json
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\QLThiDuaGiaoVien.pdb
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Bcl.Cryptography.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Data.SqlClient.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Data.SqlClient.Internal.Logging.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.Caching.Abstractions.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.Caching.Memory.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.Logging.Abstractions.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.Options.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.Extensions.Primitives.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.Abstractions.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.JsonWebTokens.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.Logging.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.Protocols.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.IdentityModel.Tokens.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\Microsoft.SqlServer.Server.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\System.IdentityModel.Tokens.Jwt.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\System.Threading.RateLimiting.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\cs\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\de\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\es\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\fr\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\it\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\ja\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\ko\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\pl\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\pt-BR\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\ru\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\tr\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\csn\QuanLyThiDuaGV\bin\TestBuild\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
