@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QLThiDuaGiaoVien.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e65e134b195f77e4ce27ce465bf7892ab333f1e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("QLThiDuaGiaoVien.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QLThiDuaGiaoVien.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
